@@ -1,8 +1,6 @@
 <p align="center">
-  <img src="./assets/hero-city.webp" width="100%" alt="Neon cyber city flythrough with cyan and magenta light trails"/>
+  <img src="./assets/hero-avatar.webp" width="100%" alt="Vicky GitHub profile photo with the name VICKY"/>
 </p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:000000,30:7B2CBF,70:FF00FF,100:00FFFF&section=header&text=VICKY&fontColor=ffffff&fontSize=90&animation=fadeIn&fontAlignY=38&desc=Next.js%20Developer%20%7C%20Web3%20Pioneer&descAlignY=60&descAlign=50&descSize=22" width="100%" alt="Vicky — Next.js Developer | Web3 Pioneer"/>
 
 <div align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="neon divider"/>
