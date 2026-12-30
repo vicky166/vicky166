@@ -129,7 +129,7 @@
 
 <p align="center">
   <a href="https://github.com/vicky166">
-    <img src="https://img.shields.io/badge/GitHub-vicky166-FFEB00?style=for-the-badge&logo=github&logoColor=000000" alt="GitHub vicky166"/>
+    <img src="https://img.shields.io/badge/GitHub-vicky166-FFEB00?style=for-the-badge&logo=github&logoColor=000000&labelColor=FFEB00" alt="GitHub vicky166"/>
   </a>
   <a href="https://nexus-pi-teal.vercel.app">
     <img src="https://img.shields.io/badge/Nexus-Live-FFEB00?style=for-the-badge&logo=vercel&logoColor=000000&labelColor=FFEB00" alt="Nexus live"/>
