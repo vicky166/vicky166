@@ -10,7 +10,7 @@
   <img src="./assets/h-hey.svg" width="100%" alt="Hey, I'm Vicky"/>
 </p>
 <p align="center">
-  <img src="./assets/intro.svg" width="100%" alt="Next.js Developer and Web3 Pioneer intro"/>
+  <img src="./assets/intro-short.svg" width="100%" alt="Next.js Developer and Web3 Pioneer intro"/>
 </p>
 
 <div align="center">
