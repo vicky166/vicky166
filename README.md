@@ -16,7 +16,9 @@
   <img src="https://img.shields.io/badge/STATUS-BUILDING-FFEB00?style=for-the-badge&labelColor=FFEB00&color=FFEB00" alt="Status building"/>
 </p>
 
-<h2 align="center"><span style="color:#FFEB00">Hey, I'm Vicky</span></h2>
+<p align="center">
+  <img src="./assets/h-hey.svg" width="100%" alt="Hey, I'm Vicky"/>
+</p>
 <p align="center">
   <span style="color:#FFEB00"><b>Next.js Developer</b> · <b>Web3 Pioneer</b><br/>
   I build fast product UIs and on-chain apps — from pixel-perfect frontends to Solidity contracts, wallets, and dApps.</span>
@@ -35,9 +37,13 @@
   <img src="./assets/divider.gif" width="100%" alt="yellow divider"/>
 </div>
 
-<h2 align="center"><span style="color:#FFEB00">TECH STACK</span></h2>
+<p align="center">
+  <img src="./assets/h-stack.svg" width="100%" alt="TECH STACK"/>
+</p>
 
-<h3 align="center"><span style="color:#FFEB00">Core Technologies</span></h3>
+<p align="center">
+  <img src="./assets/h-core.svg" width="100%" alt="Core Technologies"/>
+</p>
 <p align="center">
   <img src="https://img.shields.io/badge/TypeScript-FFEB00?style=for-the-badge&logo=typescript&logoColor=000000" alt="TypeScript"/>
   <img src="https://img.shields.io/badge/JavaScript-FFEB00?style=for-the-badge&logo=javascript&logoColor=000000" alt="JavaScript"/>
@@ -46,7 +52,9 @@
   <img src="https://img.shields.io/badge/Solidity-FFEB00?style=for-the-badge&logo=solidity&logoColor=000000" alt="Solidity"/>
 </p>
 
-<h3 align="center"><span style="color:#FFEB00">Frontend Ecosystem</span></h3>
+<p align="center">
+  <img src="./assets/h-front.svg" width="100%" alt="Frontend Ecosystem"/>
+</p>
 <p align="center">
   <img src="https://img.shields.io/badge/Next.js-FFEB00?style=for-the-badge&logo=next.js&logoColor=000000" alt="Next.js"/>
   <img src="https://img.shields.io/badge/React-FFEB00?style=for-the-badge&logo=react&logoColor=000000" alt="React"/>
@@ -55,7 +63,9 @@
   <img src="https://img.shields.io/badge/shadcn/ui-FFEB00?style=for-the-badge&logo=shadcnui&logoColor=000000" alt="shadcn/ui"/>
 </p>
 
-<h3 align="center"><span style="color:#FFEB00">Web3 Toolkit</span></h3>
+<p align="center">
+  <img src="./assets/h-web3.svg" width="100%" alt="Web3 Toolkit"/>
+</p>
 <p align="center">
   <img src="https://img.shields.io/badge/Ethereum-FFEB00?style=for-the-badge&logo=ethereum&logoColor=000000" alt="Ethereum"/>
   <img src="https://img.shields.io/badge/WAGMI-FFEB00?style=for-the-badge" alt="WAGMI"/>
@@ -67,7 +77,9 @@
   <img src="./assets/divider.gif" width="100%" alt="yellow divider"/>
 </div>
 
-<h2 align="center"><span style="color:#FFEB00">GITHUB TELEMETRY</span></h2>
+<p align="center">
+  <img src="./assets/h-telemetry.svg" width="100%" alt="GITHUB TELEMETRY"/>
+</p>
 
 <p align="center">
   <img height="180" src="https://github-stats-extended.vercel.app/api?username=vicky166&show_icons=true&hide_border=true&bg_color=000000&title_color=FFEB00&icon_color=FFEB00&text_color=FFEB00&ring_color=FFEB00" alt="GitHub stats for vicky166"/>
@@ -89,46 +101,31 @@
   <img src="./assets/divider.gif" width="100%" alt="yellow divider"/>
 </div>
 
-<h2 align="center"><span style="color:#FFEB00">FEATURED BUILDS</span></h2>
+<p align="center">
+  <img src="./assets/h-builds.svg" width="100%" alt="FEATURED BUILDS"/>
+</p>
 
-<table>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/vicky166/Nexus"><b>Nexus</b></a><br/>
-      TypeScript · <a href="https://nexus-pi-teal.vercel.app">Live demo</a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/vicky166/Swap"><b>Swap</b></a><br/>
-      Web3 swap · TypeScript · <a href="https://swap-tau.vercel.app">Live demo</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/vicky166/Dao"><b>Dao</b></a><br/>
-      On-chain governance · TypeScript
-    </td>
-    <td width="50%">
-      <a href="https://github.com/vicky166/Staking"><b>Staking</b></a><br/>
-      Token staking · TypeScript
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/vicky166/Nft-minting"><b>Nft-minting</b></a><br/>
-      NFT mint flow · JavaScript
-    </td>
-    <td width="50%">
-      <a href="https://github.com/vicky166/nordlys-travel"><b>nordlys-travel</b></a><br/>
-      Nordic travel site · Next.js · <a href="https://nordlys-travel-alpha.vercel.app">Live demo</a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/vicky166/Nexus"><img src="https://img.shields.io/badge/Nexus-TypeScript-FFEB00?style=for-the-badge&labelColor=FFEB00&color=FFEB00" alt="Nexus"/></a>
+  <a href="https://nexus-pi-teal.vercel.app"><img src="https://img.shields.io/badge/Nexus-Live-FFEB00?style=for-the-badge&labelColor=FFEB00&color=FFEB00" alt="Nexus live"/></a>
+  <a href="https://github.com/vicky166/Swap"><img src="https://img.shields.io/badge/Swap-Web3-FFEB00?style=for-the-badge&labelColor=FFEB00&color=FFEB00" alt="Swap"/></a>
+  <a href="https://swap-tau.vercel.app"><img src="https://img.shields.io/badge/Swap-Live-FFEB00?style=for-the-badge&labelColor=FFEB00&color=FFEB00" alt="Swap live"/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/vicky166/Dao"><img src="https://img.shields.io/badge/Dao-Governance-FFEB00?style=for-the-badge&labelColor=FFEB00&color=FFEB00" alt="Dao"/></a>
+  <a href="https://github.com/vicky166/Staking"><img src="https://img.shields.io/badge/Staking-Token-FFEB00?style=for-the-badge&labelColor=FFEB00&color=FFEB00" alt="Staking"/></a>
+  <a href="https://github.com/vicky166/Nft-minting"><img src="https://img.shields.io/badge/Nft--minting-JavaScript-FFEB00?style=for-the-badge&labelColor=FFEB00&color=FFEB00" alt="Nft-minting"/></a>
+  <a href="https://github.com/vicky166/nordlys-travel"><img src="https://img.shields.io/badge/nordlys--travel-Next.js-FFEB00?style=for-the-badge&labelColor=FFEB00&color=FFEB00" alt="nordlys-travel"/></a>
+  <a href="https://nordlys-travel-alpha.vercel.app"><img src="https://img.shields.io/badge/nordlys--travel-Live-FFEB00?style=for-the-badge&labelColor=FFEB00&color=FFEB00" alt="nordlys-travel live"/></a>
+</p>
 
 <div align="center">
   <img src="./assets/divider.gif" width="100%" alt="yellow divider"/>
 </div>
 
-<h2 align="center"><span style="color:#FFEB00">CONNECT</span></h2>
+<p align="center">
+  <img src="./assets/h-connect.svg" width="100%" alt="CONNECT"/>
+</p>
 
 <p align="center">
   <a href="https://github.com/vicky166">
