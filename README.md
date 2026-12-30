@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero-avatar.webp" width="100%" alt="Vicky GitHub profile photo with the name VICKY"/>
+  <img src="./assets/hero-yellow.webp" width="100%" alt="Vicky GitHub profile photo with the name VICKY"/>
 </p>
 
 <div align="center">
