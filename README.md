@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero-yellow.webp" width="100%" alt="Vicky GitHub profile photo with the name VICKY"/>
+  <img src="./assets/hero-noborder.webp" width="100%" alt="Vicky GitHub profile photo with the name VICKY"/>
 </p>
 
 <div align="center">
@@ -11,26 +11,19 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/stars/vicky166?style=for-the-badge&logo=github&logoColor=000000&labelColor=FFEB00&color=FFEB00" alt="GitHub stars"/>
-  <img src="https://img.shields.io/github/followers/vicky166?style=for-the-badge&logo=github&logoColor=000000&labelColor=FFEB00&color=FFEB00" alt="GitHub followers"/>
-  <img src="https://img.shields.io/badge/STATUS-BUILDING-FFEB00?style=for-the-badge&labelColor=FFEB00&color=FFEB00" alt="Status building"/>
+  <img src="./assets/b-stars.svg" height="32" alt="Stars 0"/>
+  <img src="./assets/b-followers.svg" height="32" alt="Followers 4"/>
+  <img src="./assets/b-status.svg" height="32" alt="Status building"/>
 </p>
 
 <p align="center">
   <img src="./assets/h-hey.svg" width="100%" alt="Hey, I'm Vicky"/>
 </p>
 <p align="center">
-  <span style="color:#FFEB00"><b>Next.js Developer</b> · <b>Web3 Pioneer</b><br/>
-  I build fast product UIs and on-chain apps — from pixel-perfect frontends to Solidity contracts, wallets, and dApps.</span>
+  <img src="./assets/intro.svg" width="100%" alt="Next.js Developer and Web3 Pioneer intro"/>
 </p>
 <p align="center">
-  <span style="color:#FFEB00">Shipping with <b>Next.js · React · TypeScript · Tailwind</b><br/>
-  On-chain with <b>Solidity · Ethereum · WAGMI · Ethers.js · RainbowKit</b><br/>
-  Motion, polish, and interfaces that feel alive</span>
-</p>
-<p align="center">
-  <code>import { future } from 'digital_revolution';</code><br/>
-  <code>while(true) { code.push(limits) }</code>
+  <img src="./assets/code.svg" width="100%" alt="import future and code.push limits"/>
 </p>
 
 <div align="center">
@@ -45,32 +38,32 @@
   <img src="./assets/h-core.svg" width="100%" alt="Core Technologies"/>
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-FFEB00?style=for-the-badge&logo=typescript&logoColor=000000" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/JavaScript-FFEB00?style=for-the-badge&logo=javascript&logoColor=000000" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/HTML5-FFEB00?style=for-the-badge&logo=html5&logoColor=000000" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-FFEB00?style=for-the-badge&logo=css&logoColor=000000" alt="CSS3"/>
-  <img src="https://img.shields.io/badge/Solidity-FFEB00?style=for-the-badge&logo=solidity&logoColor=000000" alt="Solidity"/>
+  <img src="./assets/b-ts.svg" height="32" alt="TypeScript"/>
+  <img src="./assets/b-js.svg" height="32" alt="JavaScript"/>
+  <img src="./assets/b-html.svg" height="32" alt="HTML5"/>
+  <img src="./assets/b-css.svg" height="32" alt="CSS3"/>
+  <img src="./assets/b-sol.svg" height="32" alt="Solidity"/>
 </p>
 
 <p align="center">
   <img src="./assets/h-front.svg" width="100%" alt="Frontend Ecosystem"/>
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Next.js-FFEB00?style=for-the-badge&logo=next.js&logoColor=000000" alt="Next.js"/>
-  <img src="https://img.shields.io/badge/React-FFEB00?style=for-the-badge&logo=react&logoColor=000000" alt="React"/>
-  <img src="https://img.shields.io/badge/Tailwind-FFEB00?style=for-the-badge&logo=tailwind-css&logoColor=000000" alt="Tailwind"/>
-  <img src="https://img.shields.io/badge/Framer%20Motion-FFEB00?style=for-the-badge&logo=framer&logoColor=000000" alt="Framer Motion"/>
-  <img src="https://img.shields.io/badge/shadcn/ui-FFEB00?style=for-the-badge&logo=shadcnui&logoColor=000000" alt="shadcn/ui"/>
+  <img src="./assets/b-next.svg" height="32" alt="Next.js"/>
+  <img src="./assets/b-react.svg" height="32" alt="React"/>
+  <img src="./assets/b-tailwind.svg" height="32" alt="Tailwind"/>
+  <img src="./assets/b-framer.svg" height="32" alt="Framer Motion"/>
+  <img src="./assets/b-shadcn.svg" height="32" alt="shadcn/ui"/>
 </p>
 
 <p align="center">
   <img src="./assets/h-web3.svg" width="100%" alt="Web3 Toolkit"/>
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Ethereum-FFEB00?style=for-the-badge&logo=ethereum&logoColor=000000" alt="Ethereum"/>
-  <img src="https://img.shields.io/badge/WAGMI-FFEB00?style=for-the-badge" alt="WAGMI"/>
-  <img src="https://img.shields.io/badge/Ethers.js-FFEB00?style=for-the-badge" alt="Ethers.js"/>
-  <img src="https://img.shields.io/badge/RainbowKit-FFEB00?style=for-the-badge" alt="RainbowKit"/>
+  <img src="./assets/b-eth.svg" height="32" alt="Ethereum"/>
+  <img src="./assets/b-wagmi.svg" height="32" alt="WAGMI"/>
+  <img src="./assets/b-ethers.svg" height="32" alt="Ethers.js"/>
+  <img src="./assets/b-rainbow.svg" height="32" alt="RainbowKit"/>
 </p>
 
 <div align="center">
@@ -87,10 +80,10 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-92%25-FFEB00?style=for-the-badge&labelColor=FFEB00&color=FFEB00" alt="TypeScript 92%"/>
-  <img src="https://img.shields.io/badge/JavaScript-3%25-FFEB00?style=for-the-badge&labelColor=FFEB00&color=FFEB00" alt="JavaScript 3%"/>
-  <img src="https://img.shields.io/badge/CSS-3%25-FFEB00?style=for-the-badge&labelColor=FFEB00&color=FFEB00" alt="CSS 3%"/>
-  <img src="https://img.shields.io/badge/Solidity-1%25-FFEB00?style=for-the-badge&labelColor=FFEB00&color=FFEB00" alt="Solidity 1%"/>
+  <img src="./assets/b-ts92.svg" height="32" alt="TypeScript 92%"/>
+  <img src="./assets/b-js3.svg" height="32" alt="JavaScript 3%"/>
+  <img src="./assets/b-css3.svg" height="32" alt="CSS 3%"/>
+  <img src="./assets/b-sol1.svg" height="32" alt="Solidity 1%"/>
 </p>
 
 <p align="center">
@@ -106,17 +99,17 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/vicky166/Nexus"><img src="https://img.shields.io/badge/Nexus-TypeScript-FFEB00?style=for-the-badge&labelColor=FFEB00&color=FFEB00" alt="Nexus"/></a>
-  <a href="https://nexus-pi-teal.vercel.app"><img src="https://img.shields.io/badge/Nexus-Live-FFEB00?style=for-the-badge&labelColor=FFEB00&color=FFEB00" alt="Nexus live"/></a>
-  <a href="https://github.com/vicky166/Swap"><img src="https://img.shields.io/badge/Swap-Web3-FFEB00?style=for-the-badge&labelColor=FFEB00&color=FFEB00" alt="Swap"/></a>
-  <a href="https://swap-tau.vercel.app"><img src="https://img.shields.io/badge/Swap-Live-FFEB00?style=for-the-badge&labelColor=FFEB00&color=FFEB00" alt="Swap live"/></a>
+  <a href="https://github.com/vicky166/Nexus"><img src="./assets/b-nexus.svg" height="32" alt="Nexus"/></a>
+  <a href="https://nexus-pi-teal.vercel.app"><img src="./assets/b-nexus-live.svg" height="32" alt="Nexus live"/></a>
+  <a href="https://github.com/vicky166/Swap"><img src="./assets/b-swap.svg" height="32" alt="Swap"/></a>
+  <a href="https://swap-tau.vercel.app"><img src="./assets/b-swap-live.svg" height="32" alt="Swap live"/></a>
 </p>
 <p align="center">
-  <a href="https://github.com/vicky166/Dao"><img src="https://img.shields.io/badge/Dao-Governance-FFEB00?style=for-the-badge&labelColor=FFEB00&color=FFEB00" alt="Dao"/></a>
-  <a href="https://github.com/vicky166/Staking"><img src="https://img.shields.io/badge/Staking-Token-FFEB00?style=for-the-badge&labelColor=FFEB00&color=FFEB00" alt="Staking"/></a>
-  <a href="https://github.com/vicky166/Nft-minting"><img src="https://img.shields.io/badge/Nft--minting-JavaScript-FFEB00?style=for-the-badge&labelColor=FFEB00&color=FFEB00" alt="Nft-minting"/></a>
-  <a href="https://github.com/vicky166/nordlys-travel"><img src="https://img.shields.io/badge/nordlys--travel-Next.js-FFEB00?style=for-the-badge&labelColor=FFEB00&color=FFEB00" alt="nordlys-travel"/></a>
-  <a href="https://nordlys-travel-alpha.vercel.app"><img src="https://img.shields.io/badge/nordlys--travel-Live-FFEB00?style=for-the-badge&labelColor=FFEB00&color=FFEB00" alt="nordlys-travel live"/></a>
+  <a href="https://github.com/vicky166/Dao"><img src="./assets/b-dao.svg" height="32" alt="Dao"/></a>
+  <a href="https://github.com/vicky166/Staking"><img src="./assets/b-staking.svg" height="32" alt="Staking"/></a>
+  <a href="https://github.com/vicky166/Nft-minting"><img src="./assets/b-nft.svg" height="32" alt="Nft-minting"/></a>
+  <a href="https://github.com/vicky166/nordlys-travel"><img src="./assets/b-nordlys.svg" height="32" alt="nordlys-travel"/></a>
+  <a href="https://nordlys-travel-alpha.vercel.app"><img src="./assets/b-nordlys-live.svg" height="32" alt="nordlys-travel live"/></a>
 </p>
 
 <div align="center">
@@ -129,18 +122,18 @@
 
 <p align="center">
   <a href="https://github.com/vicky166">
-    <img src="https://img.shields.io/badge/GitHub-vicky166-FFEB00?style=for-the-badge&logo=github&logoColor=000000&labelColor=FFEB00" alt="GitHub vicky166"/>
+    <img src="./assets/b-github.svg" height="32" alt="GitHub vicky166"/>
   </a>
   <a href="https://nexus-pi-teal.vercel.app">
-    <img src="https://img.shields.io/badge/Nexus-Live-FFEB00?style=for-the-badge&logo=vercel&logoColor=000000&labelColor=FFEB00" alt="Nexus live"/>
+    <img src="./assets/b-nexus-live.svg" height="32" alt="Nexus live"/>
   </a>
   <a href="https://swap-tau.vercel.app">
-    <img src="https://img.shields.io/badge/Swap-Live-FFEB00?style=for-the-badge&logo=vercel&logoColor=000000&labelColor=FFEB00" alt="Swap live"/>
+    <img src="./assets/b-swap-live.svg" height="32" alt="Swap live"/>
   </a>
 </p>
 
 <p align="center">
-  <span style="color:#FFEB00"><i>Thanks for stopping by. Star the repos, fork the future.</i></span>
+  <img src="./assets/thanks.svg" width="100%" alt="Thanks for stopping by. Star the repos, fork the future."/>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:000000,50:FFEB00,100:000000&section=footer" width="100%" alt="footer wave"/>

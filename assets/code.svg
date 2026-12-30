@@ -1,0 +1,5 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="900" height="64" viewBox="0 0 900 64" role="img" aria-label="Code lines">
+  <rect width="900" height="64" fill="#000000"/>
+  <text x="450" y="26" text-anchor="middle" fill="#FFEB00" font-family="Consolas, monospace" font-size="16">import { future } from 'digital_revolution';</text>
+  <text x="450" y="50" text-anchor="middle" fill="#FFEB00" font-family="Consolas, monospace" font-size="16">while(true) { code.push(limits) }</text>
+</svg>

@@ -1,0 +1,4 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="80" height="32" viewBox="0 0 80 32" role="img" aria-label="SWAP">
+  <rect width="80" height="32" rx="4" fill="#000000" stroke="#FFEB00" stroke-width="2"/>
+  <text x="40" y="21" text-anchor="middle" fill="#FFEB00" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">SWAP</text>
+</svg>

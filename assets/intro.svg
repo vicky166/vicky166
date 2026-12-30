@@ -1,0 +1,9 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="900" height="168" viewBox="0 0 900 168" role="img" aria-label="Intro">
+  <rect width="900" height="168" fill="#000000"/>
+  <text x="450" y="28" text-anchor="middle" fill="#FFEB00" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">Next.js Developer  ·  Web3 Pioneer</text>
+  <text x="450" y="58" text-anchor="middle" fill="#FFEB00" font-family="Segoe UI, Arial, sans-serif" font-size="15">I build fast product UIs and on-chain apps — from pixel-perfect frontends</text>
+  <text x="450" y="80" text-anchor="middle" fill="#FFEB00" font-family="Segoe UI, Arial, sans-serif" font-size="15">to Solidity contracts, wallets, and dApps.</text>
+  <text x="450" y="112" text-anchor="middle" fill="#FFEB00" font-family="Segoe UI, Arial, sans-serif" font-size="15">Shipping with Next.js · React · TypeScript · Tailwind</text>
+  <text x="450" y="136" text-anchor="middle" fill="#FFEB00" font-family="Segoe UI, Arial, sans-serif" font-size="15">On-chain with Solidity · Ethereum · WAGMI · Ethers.js · RainbowKit</text>
+  <text x="450" y="160" text-anchor="middle" fill="#FFEB00" font-family="Segoe UI, Arial, sans-serif" font-size="15">Motion, polish, and interfaces that feel alive</text>
+</svg>
