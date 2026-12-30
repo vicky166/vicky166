@@ -1,1 +1,1 @@
-<p align="center"><img src="./assets/v2/profile-join.webp" width="100%" alt="Vicky GitHub profile with the name VICKY, Hey I'm Vicky, tech stack, GitHub telemetry, featured builds, and yellow butterflies leaving glitter."/></p>
+<p align="center"><img src="./assets/v2/profile-duo.webp" width="100%" alt="Vicky GitHub profile with the name VICKY, Hey I'm Vicky, tech stack, GitHub telemetry, featured builds, and two yellow butterflies flying independently across the whole section."/></p>
