@@ -109,18 +109,38 @@
 
 <h2 align="center"><span style="color:#00FFFF">🚀 FEATURED BUILDS</span></h2>
 
-<p align="center">
-  <a href="https://github.com/vicky166/Nexus"><img src="https://github-stats-extended.vercel.app/api/pin/?username=vicky166&repo=Nexus&hide_border=true&bg_color=0D1117&title_color=00FFFF&icon_color=FF00FF&text_color=C9D1D9" alt="Nexus"/></a>
-  <a href="https://github.com/vicky166/Swap"><img src="https://github-stats-extended.vercel.app/api/pin/?username=vicky166&repo=Swap&hide_border=true&bg_color=0D1117&title_color=00FFFF&icon_color=FF00FF&text_color=C9D1D9" alt="Swap"/></a>
-</p>
-<p align="center">
-  <a href="https://github.com/vicky166/Dao"><img src="https://github-stats-extended.vercel.app/api/pin/?username=vicky166&repo=Dao&hide_border=true&bg_color=0D1117&title_color=00FFFF&icon_color=FF00FF&text_color=C9D1D9" alt="Dao"/></a>
-  <a href="https://github.com/vicky166/Staking"><img src="https://github-stats-extended.vercel.app/api/pin/?username=vicky166&repo=Staking&hide_border=true&bg_color=0D1117&title_color=00FFFF&icon_color=FF00FF&text_color=C9D1D9" alt="Staking"/></a>
-</p>
-<p align="center">
-  <a href="https://github.com/vicky166/Nft-minting"><img src="https://github-stats-extended.vercel.app/api/pin/?username=vicky166&repo=Nft-minting&hide_border=true&bg_color=0D1117&title_color=00FFFF&icon_color=FF00FF&text_color=C9D1D9" alt="Nft-minting"/></a>
-  <a href="https://github.com/vicky166/nordlys-travel"><img src="https://github-stats-extended.vercel.app/api/pin/?username=vicky166&repo=nordlys-travel&hide_border=true&bg_color=0D1117&title_color=00FFFF&icon_color=FF00FF&text_color=C9D1D9" alt="nordlys-travel"/></a>
-</p>
+<table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/vicky166/Nexus"><b>Nexus</b></a><br/>
+      TypeScript · <a href="https://nexus-pi-teal.vercel.app">Live demo</a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/vicky166/Swap"><b>Swap</b></a><br/>
+      Web3 swap · TypeScript · <a href="https://swap-tau.vercel.app">Live demo</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/vicky166/Dao"><b>Dao</b></a><br/>
+      On-chain governance · TypeScript
+    </td>
+    <td width="50%">
+      <a href="https://github.com/vicky166/Staking"><b>Staking</b></a><br/>
+      Token staking · TypeScript
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/vicky166/Nft-minting"><b>Nft-minting</b></a><br/>
+      NFT mint flow · JavaScript
+    </td>
+    <td width="50%">
+      <a href="https://github.com/vicky166/nordlys-travel"><b>nordlys-travel</b></a><br/>
+      Nordic travel site · Next.js · <a href="https://nordlys-travel-alpha.vercel.app">Live demo</a>
+    </td>
+  </tr>
+</table>
 
 <div align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="neon divider"/>
