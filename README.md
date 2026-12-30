@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/hero-anime.gif" width="100%" alt="Anime-style ninja coder on a rainy neon rooftop, cyan and magenta energy turning into code"/>
+</p>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:000000,30:7B2CBF,70:FF00FF,100:00FFFF&section=header&text=VICKY&fontColor=ffffff&fontSize=90&animation=fadeIn&fontAlignY=38&desc=Next.js%20Developer%20%7C%20Web3%20Pioneer&descAlignY=60&descAlign=50&descSize=22" width="100%" alt="Vicky — Next.js Developer | Web3 Pioneer"/>
 
 <div align="center">
